@@ -1,0 +1,1368 @@
+{
+  "generatedAt": "2026-11-30T16:51:53.162Z",
+  "disclaimer": "Synthetic demo dataset for BooRoute. Addresses, decorations and candy values are fictional.",
+  "center": {
+    "lat": 42.5195,
+    "lng": -70.8967
+  },
+  "blocks": [
+    {
+      "id": "witchcraft",
+      "name": "Witchcraft Ln",
+      "popularity": 92,
+      "peakHour": 19,
+      "center": {
+        "lat": 42.520537874999995,
+        "lng": -70.897296375
+      }
+    },
+    {
+      "id": "derby",
+      "name": "Derby St",
+      "popularity": 78,
+      "peakHour": 19.4,
+      "center": {
+        "lat": 42.51944687499999,
+        "lng": -70.89730712500001
+      }
+    },
+    {
+      "id": "essex",
+      "name": "Essex St",
+      "popularity": 64,
+      "peakHour": 20,
+      "center": {
+        "lat": 42.518343,
+        "lng": -70.8978075
+      }
+    },
+    {
+      "id": "turner",
+      "name": "Turner St",
+      "popularity": 58,
+      "peakHour": 19.8,
+      "center": {
+        "lat": 42.517267875,
+        "lng": -70.89688825
+      }
+    },
+    {
+      "id": "pickering",
+      "name": "Pickering St",
+      "popularity": 84,
+      "peakHour": 19.2,
+      "center": {
+        "lat": 42.51873425,
+        "lng": -70.89961325
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange St",
+      "popularity": 71,
+      "peakHour": 19.6,
+      "center": {
+        "lat": 42.51883675,
+        "lng": -70.89761475
+      }
+    },
+    {
+      "id": "harbor",
+      "name": "Harbor Walk",
+      "popularity": 88,
+      "peakHour": 18.8,
+      "center": {
+        "lat": 42.51885875,
+        "lng": -70.895373875
+      }
+    },
+    {
+      "id": "bates",
+      "name": "Bates Ln",
+      "popularity": 49,
+      "peakHour": 20.4,
+      "center": {
+        "lat": 42.518827375,
+        "lng": -70.893294375
+      }
+    }
+  ],
+  "houses": [
+    {
+      "id": "witchcraft-1",
+      "address": "4 Witchcraft Ln",
+      "block": "witchcraft",
+      "lat": 42.520492,
+      "lng": -70.89981,
+      "decor": 2,
+      "candy": 5,
+      "lighting": 85,
+      "traffic": 22,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Skeleton band",
+      "pet": null,
+      "treats": [
+        "lollipop",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "witchcraft-2",
+      "address": "7 Witchcraft Ln",
+      "block": "witchcraft",
+      "lat": 42.520564,
+      "lng": -70.899146,
+      "decor": 2,
+      "candy": 4,
+      "lighting": 93,
+      "traffic": 20,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Vampire tea room",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "lollipop",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "witchcraft-3",
+      "address": "11 Witchcraft Ln",
+      "block": "witchcraft",
+      "lat": 42.520571,
+      "lng": -70.898329,
+      "decor": 5,
+      "candy": 4,
+      "lighting": 85,
+      "traffic": 25,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Mad scientist lab",
+      "pet": "Very friendly golden retriever",
+      "treats": [
+        "lollipop",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "witchcraft-4",
+      "address": "15 Witchcraft Ln",
+      "block": "witchcraft",
+      "lat": 42.520538,
+      "lng": -70.897637,
+      "decor": 5,
+      "candy": 1,
+      "lighting": 94,
+      "traffic": 20,
+      "sidewalk": true,
+      "stairs": true,
+      "theme": "Witch coven porch",
+      "pet": "Senior beagle, ignore him",
+      "treats": [
+        "lollipop",
+        "sour",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "witchcraft-5",
+      "address": "18 Witchcraft Ln",
+      "block": "witchcraft",
+      "lat": 42.520524,
+      "lng": -70.896986,
+      "decor": 5,
+      "candy": 3,
+      "lighting": 79,
+      "traffic": 29,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Witch coven porch",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "lollipop",
+        "sour",
+        "cookies",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "witchcraft-6",
+      "address": "23 Witchcraft Ln",
+      "block": "witchcraft",
+      "lat": 42.520531,
+      "lng": -70.896198,
+      "decor": 5,
+      "candy": 5,
+      "lighting": 93,
+      "traffic": 30,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Graveyard fog machine",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "chocolate",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "witchcraft-7",
+      "address": "27 Witchcraft Ln",
+      "block": "witchcraft",
+      "lat": 42.520518,
+      "lng": -70.895493,
+      "decor": 3,
+      "candy": 4,
+      "lighting": 96,
+      "traffic": 18,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Spider tunnel",
+      "pet": "Cat supervising from the window",
+      "treats": [
+        "chocolate",
+        "gummy",
+        "cookies"
+      ]
+    },
+    {
+      "id": "witchcraft-8",
+      "address": "31 Witchcraft Ln",
+      "block": "witchcraft",
+      "lat": 42.520565,
+      "lng": -70.894772,
+      "decor": 3,
+      "candy": 3,
+      "lighting": 86,
+      "traffic": 17,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Glowing ghouls",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "sour",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "derby-1",
+      "address": "3 Derby St",
+      "block": "derby",
+      "lat": 42.519388,
+      "lng": -70.899519,
+      "decor": 1,
+      "candy": 2,
+      "lighting": 75,
+      "traffic": 49,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Spider tunnel",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "sour",
+        "hard candy",
+        "cookies"
+      ]
+    },
+    {
+      "id": "derby-2",
+      "address": "6 Derby St",
+      "block": "derby",
+      "lat": 42.519475,
+      "lng": -70.898881,
+      "decor": 3,
+      "candy": 4,
+      "lighting": 71,
+      "traffic": 52,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Witch coven porch",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "gummy",
+        "hard candy",
+        "cookies"
+      ]
+    },
+    {
+      "id": "derby-3",
+      "address": "11 Derby St",
+      "block": "derby",
+      "lat": 42.519389,
+      "lng": -70.898208,
+      "decor": 2,
+      "candy": 4,
+      "lighting": 79,
+      "traffic": 41,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Spider tunnel",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "chocolate",
+        "gummy",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "derby-4",
+      "address": "16 Derby St",
+      "block": "derby",
+      "lat": 42.519501,
+      "lng": -70.897575,
+      "decor": 4,
+      "candy": 1,
+      "lighting": 72,
+      "traffic": 39,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Pirate cove",
+      "pet": null,
+      "treats": [
+        "lollipop",
+        "sour"
+      ]
+    },
+    {
+      "id": "derby-5",
+      "address": "19 Derby St",
+      "block": "derby",
+      "lat": 42.519463,
+      "lng": -70.897042,
+      "decor": 1,
+      "candy": 3,
+      "lighting": 78,
+      "traffic": 46,
+      "sidewalk": true,
+      "stairs": true,
+      "theme": "Glowing ghouls",
+      "pet": null,
+      "treats": [
+        "lollipop",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "derby-6",
+      "address": "23 Derby St",
+      "block": "derby",
+      "lat": 42.519447,
+      "lng": -70.896359,
+      "decor": 4,
+      "candy": 5,
+      "lighting": 67,
+      "traffic": 54,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Witch coven porch",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "chocolate",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "derby-7",
+      "address": "26 Derby St",
+      "block": "derby",
+      "lat": 42.519502,
+      "lng": -70.895702,
+      "decor": 1,
+      "candy": 2,
+      "lighting": 70,
+      "traffic": 41,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Skeleton band",
+      "pet": "Senior beagle, ignore him",
+      "treats": [
+        "sour",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "derby-8",
+      "address": "31 Derby St",
+      "block": "derby",
+      "lat": 42.51941,
+      "lng": -70.895171,
+      "decor": 5,
+      "candy": 3,
+      "lighting": 77,
+      "traffic": 44,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Skeleton band",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "gummy",
+        "hard candy",
+        "cookies"
+      ]
+    },
+    {
+      "id": "essex-1",
+      "address": "2 Essex St",
+      "block": "essex",
+      "lat": 42.518374,
+      "lng": -70.900091,
+      "decor": 1,
+      "candy": 5,
+      "lighting": 55,
+      "traffic": 84,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Pumpkin wall",
+      "pet": null,
+      "treats": [
+        "lollipop",
+        "sour",
+        "cookies",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "essex-2",
+      "address": "7 Essex St",
+      "block": "essex",
+      "lat": 42.518325,
+      "lng": -70.899411,
+      "decor": 1,
+      "candy": 1,
+      "lighting": 56,
+      "traffic": 80,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Neon ghost rave",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "essex-3",
+      "address": "11 Essex St",
+      "block": "essex",
+      "lat": 42.518318,
+      "lng": -70.89878,
+      "decor": 3,
+      "candy": 1,
+      "lighting": 66,
+      "traffic": 76,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Graveyard fog machine",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "sour",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "essex-4",
+      "address": "14 Essex St",
+      "block": "essex",
+      "lat": 42.518302,
+      "lng": -70.898167,
+      "decor": 5,
+      "candy": 2,
+      "lighting": 62,
+      "traffic": 75,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Pirate cove",
+      "pet": "Very friendly golden retriever",
+      "treats": [
+        "lollipop",
+        "cookies",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "essex-5",
+      "address": "18 Essex St",
+      "block": "essex",
+      "lat": 42.518402,
+      "lng": -70.897443,
+      "decor": 5,
+      "candy": 1,
+      "lighting": 67,
+      "traffic": 73,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Candy graveyard",
+      "pet": "Senior beagle, ignore him",
+      "treats": [
+        "lollipop",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "essex-6",
+      "address": "24 Essex St",
+      "block": "essex",
+      "lat": 42.518401,
+      "lng": -70.896792,
+      "decor": 3,
+      "candy": 4,
+      "lighting": 55,
+      "traffic": 71,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Candy graveyard",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "hard candy",
+        "cookies"
+      ]
+    },
+    {
+      "id": "essex-7",
+      "address": "26 Essex St",
+      "block": "essex",
+      "lat": 42.51832,
+      "lng": -70.896229,
+      "decor": 2,
+      "candy": 1,
+      "lighting": 61,
+      "traffic": 85,
+      "sidewalk": true,
+      "stairs": true,
+      "theme": "Skeleton band",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "essex-8",
+      "address": "31 Essex St",
+      "block": "essex",
+      "lat": 42.518302,
+      "lng": -70.895547,
+      "decor": 2,
+      "candy": 2,
+      "lighting": 58,
+      "traffic": 76,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Glowing ghouls",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "gummy",
+        "hard candy",
+        "cookies"
+      ]
+    },
+    {
+      "id": "turner-1",
+      "address": "2 Turner St",
+      "block": "turner",
+      "lat": 42.517274,
+      "lng": -70.898882,
+      "decor": 2,
+      "candy": 4,
+      "lighting": 51,
+      "traffic": 34,
+      "sidewalk": false,
+      "stairs": false,
+      "theme": "Mad scientist lab",
+      "pet": "Senior beagle, ignore him",
+      "treats": [
+        "lollipop",
+        "sour"
+      ]
+    },
+    {
+      "id": "turner-2",
+      "address": "7 Turner St",
+      "block": "turner",
+      "lat": 42.517207,
+      "lng": -70.898319,
+      "decor": 3,
+      "candy": 1,
+      "lighting": 62,
+      "traffic": 32,
+      "sidewalk": false,
+      "stairs": true,
+      "theme": "Haunted doll parlor",
+      "pet": "Cat supervising from the window",
+      "treats": [
+        "chocolate",
+        "sour",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "turner-3",
+      "address": "10 Turner St",
+      "block": "turner",
+      "lat": 42.517258,
+      "lng": -70.897815,
+      "decor": 2,
+      "candy": 2,
+      "lighting": 59,
+      "traffic": 40,
+      "sidewalk": false,
+      "stairs": false,
+      "theme": "Graveyard fog machine",
+      "pet": "Senior beagle, ignore him",
+      "treats": [
+        "chocolate",
+        "sour"
+      ]
+    },
+    {
+      "id": "turner-4",
+      "address": "15 Turner St",
+      "block": "turner",
+      "lat": 42.51719,
+      "lng": -70.89724,
+      "decor": 1,
+      "candy": 5,
+      "lighting": 61,
+      "traffic": 37,
+      "sidewalk": false,
+      "stairs": false,
+      "theme": "Graveyard fog machine",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "sour",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "turner-5",
+      "address": "18 Turner St",
+      "block": "turner",
+      "lat": 42.517294,
+      "lng": -70.896618,
+      "decor": 3,
+      "candy": 4,
+      "lighting": 56,
+      "traffic": 36,
+      "sidewalk": false,
+      "stairs": false,
+      "theme": "Pumpkin wall",
+      "pet": "Very friendly golden retriever",
+      "treats": [
+        "chocolate",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "turner-6",
+      "address": "22 Turner St",
+      "block": "turner",
+      "lat": 42.517304,
+      "lng": -70.896002,
+      "decor": 1,
+      "candy": 5,
+      "lighting": 49,
+      "traffic": 27,
+      "sidewalk": false,
+      "stairs": false,
+      "theme": "Neon ghost rave",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "gummy",
+        "hard candy",
+        "cookies"
+      ]
+    },
+    {
+      "id": "turner-7",
+      "address": "27 Turner St",
+      "block": "turner",
+      "lat": 42.517308,
+      "lng": -70.895403,
+      "decor": 1,
+      "candy": 1,
+      "lighting": 62,
+      "traffic": 34,
+      "sidewalk": false,
+      "stairs": false,
+      "theme": "Glowing ghouls",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "gummy",
+        "cookies",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "turner-8",
+      "address": "30 Turner St",
+      "block": "turner",
+      "lat": 42.517308,
+      "lng": -70.894827,
+      "decor": 3,
+      "candy": 1,
+      "lighting": 50,
+      "traffic": 29,
+      "sidewalk": false,
+      "stairs": true,
+      "theme": "Graveyard fog machine",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "chocolate",
+        "gummy",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "pickering-1",
+      "address": "3 Pickering St",
+      "block": "pickering",
+      "lat": 42.517274,
+      "lng": -70.899601,
+      "decor": 5,
+      "candy": 3,
+      "lighting": 73,
+      "traffic": 33,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Skeleton band",
+      "pet": "Very friendly golden retriever",
+      "treats": [
+        "lollipop",
+        "sour",
+        "cookies"
+      ]
+    },
+    {
+      "id": "pickering-2",
+      "address": "8 Pickering St",
+      "block": "pickering",
+      "lat": 42.517727,
+      "lng": -70.899663,
+      "decor": 3,
+      "candy": 4,
+      "lighting": 85,
+      "traffic": 34,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Glowing ghouls",
+      "pet": null,
+      "treats": [
+        "lollipop",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "pickering-3",
+      "address": "11 Pickering St",
+      "block": "pickering",
+      "lat": 42.518066,
+      "lng": -70.899603,
+      "decor": 1,
+      "candy": 5,
+      "lighting": 85,
+      "traffic": 36,
+      "sidewalk": true,
+      "stairs": true,
+      "theme": "Spider tunnel",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "sour",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "pickering-4",
+      "address": "16 Pickering St",
+      "block": "pickering",
+      "lat": 42.518511,
+      "lng": -70.89963,
+      "decor": 4,
+      "candy": 2,
+      "lighting": 74,
+      "traffic": 31,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Mad scientist lab",
+      "pet": "Senior beagle, ignore him",
+      "treats": [
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "pickering-5",
+      "address": "19 Pickering St",
+      "block": "pickering",
+      "lat": 42.519018,
+      "lng": -70.89961,
+      "decor": 3,
+      "candy": 2,
+      "lighting": 74,
+      "traffic": 33,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Mad scientist lab",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "sour",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "pickering-6",
+      "address": "24 Pickering St",
+      "block": "pickering",
+      "lat": 42.519332,
+      "lng": -70.899632,
+      "decor": 2,
+      "candy": 1,
+      "lighting": 86,
+      "traffic": 35,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Skeleton band",
+      "pet": "Senior beagle, ignore him",
+      "treats": [
+        "lollipop",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "pickering-7",
+      "address": "27 Pickering St",
+      "block": "pickering",
+      "lat": 42.519731,
+      "lng": -70.899596,
+      "decor": 2,
+      "candy": 3,
+      "lighting": 82,
+      "traffic": 30,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Neon ghost rave",
+      "pet": "Cat supervising from the window",
+      "treats": [
+        "chocolate",
+        "sour"
+      ]
+    },
+    {
+      "id": "pickering-8",
+      "address": "31 Pickering St",
+      "block": "pickering",
+      "lat": 42.520215,
+      "lng": -70.899571,
+      "decor": 2,
+      "candy": 4,
+      "lighting": 73,
+      "traffic": 28,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Skeleton band",
+      "pet": "Senior beagle, ignore him",
+      "treats": [
+        "chocolate",
+        "gummy",
+        "hard candy",
+        "cookies"
+      ]
+    },
+    {
+      "id": "orange-1",
+      "address": "2 Orange St",
+      "block": "orange",
+      "lat": 42.517392,
+      "lng": -70.897658,
+      "decor": 1,
+      "candy": 1,
+      "lighting": 65,
+      "traffic": 38,
+      "sidewalk": true,
+      "stairs": true,
+      "theme": "Spider tunnel",
+      "pet": null,
+      "treats": [
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "orange-2",
+      "address": "6 Orange St",
+      "block": "orange",
+      "lat": 42.517796,
+      "lng": -70.897584,
+      "decor": 3,
+      "candy": 4,
+      "lighting": 75,
+      "traffic": 36,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Pirate cove",
+      "pet": "Senior beagle, ignore him",
+      "treats": [
+        "lollipop",
+        "sour",
+        "cookies",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "orange-3",
+      "address": "10 Orange St",
+      "block": "orange",
+      "lat": 42.518171,
+      "lng": -70.897634,
+      "decor": 2,
+      "candy": 1,
+      "lighting": 61,
+      "traffic": 44,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Candy graveyard",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "sour",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "orange-4",
+      "address": "15 Orange St",
+      "block": "orange",
+      "lat": 42.518612,
+      "lng": -70.897629,
+      "decor": 3,
+      "candy": 4,
+      "lighting": 76,
+      "traffic": 35,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Pirate cove",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "lollipop",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "orange-5",
+      "address": "19 Orange St",
+      "block": "orange",
+      "lat": 42.519054,
+      "lng": -70.897622,
+      "decor": 2,
+      "candy": 4,
+      "lighting": 64,
+      "traffic": 41,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Candy graveyard",
+      "pet": null,
+      "treats": [
+        "lollipop",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "orange-6",
+      "address": "24 Orange St",
+      "block": "orange",
+      "lat": 42.519491,
+      "lng": -70.897595,
+      "decor": 5,
+      "candy": 1,
+      "lighting": 74,
+      "traffic": 44,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Glowing ghouls",
+      "pet": null,
+      "treats": [
+        "gummy",
+        "lollipop",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "orange-7",
+      "address": "28 Orange St",
+      "block": "orange",
+      "lat": 42.519841,
+      "lng": -70.897535,
+      "decor": 5,
+      "candy": 5,
+      "lighting": 75,
+      "traffic": 34,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Skeleton band",
+      "pet": "Cat supervising from the window",
+      "treats": [
+        "chocolate",
+        "gummy",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "orange-8",
+      "address": "30 Orange St",
+      "block": "orange",
+      "lat": 42.520337,
+      "lng": -70.897661,
+      "decor": 2,
+      "candy": 1,
+      "lighting": 67,
+      "traffic": 35,
+      "sidewalk": true,
+      "stairs": true,
+      "theme": "Haunted doll parlor",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "gummy"
+      ]
+    },
+    {
+      "id": "harbor-1",
+      "address": "4 Harbor Walk",
+      "block": "harbor",
+      "lat": 42.517527,
+      "lng": -70.895364,
+      "decor": 4,
+      "candy": 4,
+      "lighting": 89,
+      "traffic": 8,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Candy graveyard",
+      "pet": "Senior beagle, ignore him",
+      "treats": [
+        "chocolate",
+        "gummy",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "harbor-2",
+      "address": "7 Harbor Walk",
+      "block": "harbor",
+      "lat": 42.517926,
+      "lng": -70.895379,
+      "decor": 2,
+      "candy": 3,
+      "lighting": 94,
+      "traffic": 9,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Spider tunnel",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "chocolate",
+        "sour"
+      ]
+    },
+    {
+      "id": "harbor-3",
+      "address": "10 Harbor Walk",
+      "block": "harbor",
+      "lat": 42.518325,
+      "lng": -70.89535,
+      "decor": 1,
+      "candy": 5,
+      "lighting": 94,
+      "traffic": 21,
+      "sidewalk": true,
+      "stairs": true,
+      "theme": "Spider tunnel",
+      "pet": "Senior beagle, ignore him",
+      "treats": [
+        "chocolate",
+        "sour",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "harbor-4",
+      "address": "16 Harbor Walk",
+      "block": "harbor",
+      "lat": 42.518672,
+      "lng": -70.89539,
+      "decor": 1,
+      "candy": 4,
+      "lighting": 90,
+      "traffic": 16,
+      "sidewalk": true,
+      "stairs": true,
+      "theme": "Pumpkin wall",
+      "pet": "Senior beagle, ignore him",
+      "treats": [
+        "lollipop",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "harbor-5",
+      "address": "19 Harbor Walk",
+      "block": "harbor",
+      "lat": 42.519039,
+      "lng": -70.895412,
+      "decor": 1,
+      "candy": 2,
+      "lighting": 95,
+      "traffic": 15,
+      "sidewalk": true,
+      "stairs": true,
+      "theme": "Glowing ghouls",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "gummy",
+        "lollipop",
+        "cookies",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "harbor-6",
+      "address": "24 Harbor Walk",
+      "block": "harbor",
+      "lat": 42.519451,
+      "lng": -70.895356,
+      "decor": 4,
+      "candy": 5,
+      "lighting": 90,
+      "traffic": 18,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Mad scientist lab",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "sour",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "harbor-7",
+      "address": "26 Harbor Walk",
+      "block": "harbor",
+      "lat": 42.519808,
+      "lng": -70.895373,
+      "decor": 1,
+      "candy": 4,
+      "lighting": 89,
+      "traffic": 18,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Haunted doll parlor",
+      "pet": "Cat supervising from the window",
+      "treats": [
+        "gummy",
+        "hard candy",
+        "cookies"
+      ]
+    },
+    {
+      "id": "harbor-8",
+      "address": "30 Harbor Walk",
+      "block": "harbor",
+      "lat": 42.520122,
+      "lng": -70.895367,
+      "decor": 4,
+      "candy": 3,
+      "lighting": 97,
+      "traffic": 15,
+      "sidewalk": true,
+      "stairs": false,
+      "theme": "Graveyard fog machine",
+      "pet": "Cat supervising from the window",
+      "treats": [
+        "lollipop",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "bates-1",
+      "address": "4 Bates Ln",
+      "block": "bates",
+      "lat": 42.517707,
+      "lng": -70.893262,
+      "decor": 5,
+      "candy": 1,
+      "lighting": 48,
+      "traffic": 65,
+      "sidewalk": false,
+      "stairs": true,
+      "theme": "Vampire tea room",
+      "pet": "Very friendly golden retriever",
+      "treats": [
+        "chocolate",
+        "gummy",
+        "cookies"
+      ]
+    },
+    {
+      "id": "bates-2",
+      "address": "8 Bates Ln",
+      "block": "bates",
+      "lat": 42.518062,
+      "lng": -70.893275,
+      "decor": 3,
+      "candy": 4,
+      "lighting": 52,
+      "traffic": 62,
+      "sidewalk": false,
+      "stairs": false,
+      "theme": "Pirate cove",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "chocolate",
+        "sour",
+        "hard candy",
+        "cookies"
+      ]
+    },
+    {
+      "id": "bates-3",
+      "address": "11 Bates Ln",
+      "block": "bates",
+      "lat": 42.518338,
+      "lng": -70.893305,
+      "decor": 1,
+      "candy": 1,
+      "lighting": 36,
+      "traffic": 59,
+      "sidewalk": false,
+      "stairs": true,
+      "theme": "Graveyard fog machine",
+      "pet": "Very friendly golden retriever",
+      "treats": [
+        "lollipop",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "bates-4",
+      "address": "15 Bates Ln",
+      "block": "bates",
+      "lat": 42.518672,
+      "lng": -70.893338,
+      "decor": 5,
+      "candy": 4,
+      "lighting": 48,
+      "traffic": 54,
+      "sidewalk": false,
+      "stairs": false,
+      "theme": "Mad scientist lab",
+      "pet": "Very friendly golden retriever",
+      "treats": [
+        "lollipop",
+        "sour"
+      ]
+    },
+    {
+      "id": "bates-5",
+      "address": "20 Bates Ln",
+      "block": "bates",
+      "lat": 42.519059,
+      "lng": -70.893241,
+      "decor": 1,
+      "candy": 2,
+      "lighting": 44,
+      "traffic": 51,
+      "sidewalk": false,
+      "stairs": true,
+      "theme": "Vampire tea room",
+      "pet": null,
+      "treats": [
+        "chocolate",
+        "gummy",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "bates-6",
+      "address": "24 Bates Ln",
+      "block": "bates",
+      "lat": 42.519258,
+      "lng": -70.893298,
+      "decor": 3,
+      "candy": 1,
+      "lighting": 37,
+      "traffic": 59,
+      "sidewalk": false,
+      "stairs": false,
+      "theme": "Skeleton band",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "lollipop",
+        "sour",
+        "bubble gum"
+      ]
+    },
+    {
+      "id": "bates-7",
+      "address": "26 Bates Ln",
+      "block": "bates",
+      "lat": 42.519608,
+      "lng": -70.893337,
+      "decor": 1,
+      "candy": 3,
+      "lighting": 49,
+      "traffic": 53,
+      "sidewalk": false,
+      "stairs": false,
+      "theme": "Graveyard fog machine",
+      "pet": "Barking terrier behind glass",
+      "treats": [
+        "sour",
+        "hard candy"
+      ]
+    },
+    {
+      "id": "bates-8",
+      "address": "32 Bates Ln",
+      "block": "bates",
+      "lat": 42.519915,
+      "lng": -70.893299,
+      "decor": 3,
+      "candy": 3,
+      "lighting": 36,
+      "traffic": 56,
+      "sidewalk": false,
+      "stairs": true,
+      "theme": "Neon ghost rave",
+      "pet": "Cat supervising from the window",
+      "treats": [
+        "sour",
+        "bubble gum"
+      ]
+    }
+  ]
+}

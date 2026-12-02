@@ -1,0 +1,12 @@
+{
+  "name": "Audit demo dataset",
+  "version": "1",
+  "description": "Validate the 64-house demo dataset (id/address uniqueness, decor and candy ranges, treat lists, block membership) and refresh public/data/houses.json before demos.",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "npm run audit:data && npm run export:data"
+  }
+}

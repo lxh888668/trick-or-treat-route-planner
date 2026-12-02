@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "booroute-neighborhood": {
+      "command": "node",
+      "args": ["tools/mcp-candy-server.mjs"],
+      "disabled": false,
+      "autoApprove": ["list_houses", "get_house", "audit_candy_data"]
+    }
+  }
+}

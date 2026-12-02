@@ -1,0 +1,217 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #f3eeff;
+  --ink-dim: #a99ec7;
+  --pumpkin: #ff7a1a;
+  --tox: #8b5cf6;
+  --slime: #b8ff5c;
+  --bg: #07050e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* Deep night sky: violet horizon glow + orange street-lamp haze */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(900px 520px at 78% -8%, rgba(255, 122, 26, 0.16), transparent 62%),
+    radial-gradient(760px 480px at 12% 6%, rgba(139, 92, 246, 0.22), transparent 60%),
+    radial-gradient(1100px 700px at 50% 108%, rgba(88, 28, 135, 0.28), transparent 65%),
+    linear-gradient(180deg, #09060f 0%, #07050e 45%, #05040a 100%);
+}
+
+/* Faint film grain keeps large dark areas from banding */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background: rgba(255, 122, 26, 0.35);
+  color: #fff;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.025em;
+  }
+  a {
+    color: inherit;
+  }
+  button {
+    font: inherit;
+  }
+  :focus-visible {
+    outline: 2px solid rgba(255, 154, 77, 0.9);
+    outline-offset: 2px;
+    border-radius: 8px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply relative rounded-3xl border border-white/10 bg-white/[0.045] shadow-card backdrop-blur-xl;
+  }
+
+  .card-tight {
+    @apply relative rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-md;
+  }
+
+  .hairline {
+    @apply h-px w-full bg-gradient-to-r from-transparent via-white/15 to-transparent;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition duration-200 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply btn text-midnight-950;
+    background-image: linear-gradient(135deg, #ffbe7a 0%, #ff8a2b 48%, #ff6a00 100%);
+    box-shadow: 0 10px 30px -10px rgba(255, 122, 26, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  }
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 16px 38px -12px rgba(255, 122, 26, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  }
+
+  .btn-ghost {
+    @apply btn border border-white/15 bg-white/5 text-white/85 hover:border-white/30 hover:bg-white/10;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-white/12 bg-white/[0.06] px-2.5 py-1 text-[11px] font-medium tracking-wide text-white/75;
+  }
+
+  .label {
+    @apply text-[11px] font-semibold uppercase tracking-[0.18em] text-white/45;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-white/12 bg-midnight-900/80 px-3.5 py-2.5 text-sm text-white placeholder:text-white/30 focus:border-pumpkin-500/60 focus:outline-none focus:ring-2 focus:ring-pumpkin-500/20;
+  }
+
+  .metric {
+    @apply font-display text-3xl leading-none tracking-tight text-white;
+  }
+
+  .badge-live {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-slime-400/30 bg-slime-400/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-slime-400;
+  }
+
+  .scroll-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+  }
+  .scroll-thin::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .scroll-thin::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.16);
+    border-radius: 999px;
+  }
+  .scroll-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+/* ---------- Mapbox dark treatment ---------- */
+.mapboxgl-ctrl-attrib,
+.mapboxgl-ctrl-logo {
+  opacity: 0.35 !important;
+  filter: grayscale(1);
+}
+.mapboxgl-ctrl-group {
+  background: rgba(12, 8, 24, 0.85) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  backdrop-filter: blur(8px);
+}
+.mapboxgl-ctrl-group button + button {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+.mapboxgl-ctrl-group button span {
+  filter: invert(1) opacity(0.75);
+}
+
+/* ---------- Ambience ---------- */
+@keyframes drift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(18px, -14px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-drift {
+  animation: drift 18s ease-in-out infinite;
+}
+
+@keyframes routeFlow {
+  to {
+    stroke-dashoffset: -36;
+  }
+}
+
+.route-flow {
+  stroke-dasharray: 10 8;
+  animation: routeFlow 1.4s linear infinite;
+}
+
+@keyframes barGrow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.bar-grow {
+  transform-origin: left center;
+  animation: barGrow 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

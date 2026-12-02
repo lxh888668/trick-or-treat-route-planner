@@ -1,0 +1,19 @@
+{
+  "name": "Type-check on save",
+  "version": "1",
+  "description": "Run the strict TypeScript gate after any edit to app, lib or components so the planner math cannot drift out of sync with its types.",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "app/**/*.ts",
+      "app/**/*.tsx",
+      "lib/**/*.ts",
+      "components/**/*.tsx",
+      "scripts/**/*.ts"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "npx tsc --noEmit"
+  }
+}
