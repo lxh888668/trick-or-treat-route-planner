@@ -1,0 +1,47 @@
+name: Record demo video
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Playwright with Chromium
+        run: |
+          npm install --no-save playwright
+          npx playwright install chromium --with-deps
+
+      - name: Ensure ffmpeg
+        run: command -v ffmpeg || (sudo apt-get update -y && sudo apt-get install -y ffmpeg)
+
+      - name: Record demo video against the production site
+        run: node scripts/record-demo.js
+        env:
+          BASE_URL: https://trick-or-treat-route-planner.vercel.app
+          OUTDIR: ${{ github.workspace }}
+
+      - name: Push video to ci/video branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B ci/video
+          git add demo-video.mp4
+          git commit -m "Add demo video (recorded on CI)"
+          git push -f origin ci/video
+
+      - name: Summary
+        run: |
+          ls -la demo-video.mp4 || true
+          echo "Video pushed to branch ci/video"
